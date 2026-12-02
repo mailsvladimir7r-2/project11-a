@@ -1,0 +1,17 @@
+{
+  "name": "project11-a",
+  "version": "1.0.0",
+  "description": "У проєкті секції Header та Hero переписано з чистого CSS на модульний SCSS зі збереженням усіх глобальних CSS Custom Properties (var(--...)).",
+  "main": "index.html",
+  "scripts": {
+    "sass:build": "sass scss/main.scss css/main.css --no-source-map",
+    "sass:watch": "sass --watch scss/main.scss:css/main.css"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}
